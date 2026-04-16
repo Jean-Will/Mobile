@@ -1,0 +1,8 @@
+tutorial sendo seguido : 
+https://www.youtube.com/watch?v=7uGjAMhI8G4&t=3s
+
+
+Pausado no minutos 1:17:00h
+
+REVER : Estava dando erro na image no Require 
+RESOLVIDO
